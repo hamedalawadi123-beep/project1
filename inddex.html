@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مقدمة للتداول الرقمي — الدليل العملي</title>
+  <style>
+  :root {
+    --bg: #0c0f1a;
+    --card: #101522;
+    --accent: #3ac8f5;
+    --accent2: #4ade80;
+    --muted: #9ca3af;
+    --glass: rgba(255, 255, 255, 0.05);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(180deg, #0a0f1f 0%, #0b1222 70%);
+    color: #e5eef7;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+  }
+  .logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #042026;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+  h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+  p.lead {
+    margin: 4px 0 0;
+    color: var(--muted);
+  }
+  nav {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  nav a {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: var(--glass);
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.95rem;
+    transition: background 0.3s;
+  }
+  nav a:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.03);
+  }
+  .hero {
+    padding: 20px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgba(58,200,245,0.07), rgba(74,222,128,0.04));
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .hero .info { flex: 1; }
+  .btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #042026;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+  }
+  .btn:hover {
+    background: var(--accent2);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+  }
+  th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    text-align: right;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  .small {
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  form .row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.05);
+    background: transparent;
+    color: inherit;
+  }
+  input[type=file] { padding: 6px; }
+  footer {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  @media (max-width: 880px) {
+    .grid { grid-template-columns: 1fr; }
+    .hero { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">DT</div>
+      <div class="brand">
+        <h1>التداول الرقمي — الدليل العملي للمبتدئين</h1>
+        <p class="lead">مفاهيم، أدوات، واستراتيجيات مبسطة لتداول العملات الرقمية والأسواق المالية عبر الإنترنت.</p>
+      </div>
+    </header>
+
+    <nav aria-label="قائمة تنقل">
+      <a href="#overview">نظرة عامة</a>
+      <a href="#instruments">أدوات التداول</a>
+      <a href="#podcast">بودكاست</a>
+      <a href="#video">فيديو تعليمي</a>
+      <a href="#signup">اشترك الآن</a>
+    </nav>
+
+    <main class="grid">
+      <!-- العمود الرئيسي -->
+      <section>
+        <article class="card hero" id="overview" aria-labelledby="overview-title">
+          <div class="info">
+            <h2 id="overview-title">ما هو التداول الرقمي؟</h2>
+            <p class="small">التداول الرقمي يشمل شراء وبيع الأدوات المالية عبر منصات إلكترونية — مثل العملات الرقمية، الأسهم عبر الوسائط الرقمية، والعقود مقابل الفروقات (CFD). الهدف الأساسي هو الاستفادة من فروق السعر.</p>
+            <p class="small"><strong>ملاحظة مهمة:</strong> هذا محتوى تعليمي فقط ولا يعد نصيحة استثمارية.</p>
+            <a class="btn" href="#signup">ابدأ التعلم</a>
+          </div>
+          <div style="min-width:140px;text-align:center">
+            <svg width="110" height="110" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="22" height="22" rx="5" stroke="rgba(255,255,255,0.08)"/>
+              <path d="M4 15 L9 9 L13 13 L20 6" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </article>
+
+        <section class="card" aria-labelledby="instruments">
+          <h3 id="instruments">أدوات شائعة في التداول الرقمي</h3>
+          <table>
+            <thead>
+              <tr><th>الأداة</th><th>الوصف</th><th>مستوى المخاطرة</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>العملات الرقمية</td><td class="small">بيتكوين، إيثريوم وغيرها — تقلبات عالية وفرص ربح وخسارة سريعة.</td><td>عالي</td></tr>
+              <tr><td>الأسهم الرقمية</td><td class="small">شراء أسهم شركات عبر منصات تداول على الإنترنت.</td><td>متوسط</td></tr>
+              <tr><td>العقود مقابل الفروقات (CFD)</td><td class="small">تتيح المضاربة على تحركات السعر دون امتلاك الأصل.</td><td>عالي</td></tr>
+              <tr><td>صناديق المؤشرات</td><td class="small">مناسبة للمستثمر طويل الأجل وتقليل المخاطر عبر التنويع.</td><td>منخفض-متوسط</td></tr>
+            </tbody>
+          </table>
+
+          <h4 style="margin-top:14px">مصطلحات يجب معرفتها</h4>
+          <ul class="small">
+            <li><strong>الأمر السوقي (Market Order):</strong> شراء/بيع فوري بأفضل سعر متاح.</li>
+            <li><strong>الأمر المحدد (Limit Order):</strong> شراء/بيع عند سعر تحدده أنت.</li>
+            <li><strong>الرافعة المالية (Leverage):</strong> تضخيم حجم الصفقة — يزيد المخاطر والأرباح.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="podcast" aria-labelledby="podcast-title">
+          <h3 id="podcast-title">بودكاست قصير عن استراتيجيات التداول</h3>
+          <audio controls>
+            <source src="audio/How to script _ edit your podcast intro (with templates)(MP3_160K).mp3" type="audio/mpeg">
+            المتصفح لا يدعم عنصر الصوت.
+          </audio>
+          <p class="small" style="margin-top:8px">حلقة قصيرة (12 دقيقة): نصائح لإدارة المخاطر وبناء خطة تداول بسيطة.</p>
+        </section>
+
+        <section class="card" id="video" aria-labelledby="video-title">
+          <h3 id="video-title">فيديو تعليمي: قراءة الشارت ببساطة</h3>
+          <video controls width="100%" style="border-radius:10px">
+            <source src="video/Podcast Intro Examples (Incl. Tips to Create One)(1080P_HD).mp4" type="video/mp4">
+            المتصفح لا يدعم عنصر الفيديو.
+          </video>
+          <p class="small" style="margin-top:8px">فيديو قصير يشرح خطوط الدعم والمقاومة ومؤشرات سيكلوجية بسيطة.</p>
+        </section>
+
+      </section>
+
+      <!-- الشريط الجانبي -->
+      <aside class="card">
+        <h3>احسب نسبة المخاطرة المناسبة</h3>
+        <form id="riskForm" action="#signup" onsubmit="event.preventDefault();calculateRisk();">
+          <label class="small">رأس المال (USD)</label>
+          <input id="capital" type="number" placeholder="مثال: 1000" required />
+
+          <label class="small">نسبة المخاطرة لكل صفقة (%)</label>
+          <input id="riskPercent" type="number" min="0" max="100" step="0.1" value="1" required />
+
+          <label class="small">عدد الصفقات يومياً (تقريباً)</label>
+          <input id="trades" type="number" min="1" value="1" required />
+
+          <div style="margin-top:10px">
+            <button class="btn" type="submit">احسب الآن</button>
+          </div>
+
+          <p id="riskResult" class="small" style="margin-top:12px"></p>
+        </form>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:14px 0" />
+
+        <h4>نموذج تسجيل مختصر</h4>
+        <form id="signup" action="#" onsubmit="event.preventDefault();alert('تم التسجيل — شكراً!');">
+          <label class="small">الاسم الكامل</label>
+          <input type="text" placeholder="أدخل اسمك" required />
+
+          <label class="small">البريد الإلكتروني</label>
+          <input type="email" placeholder="name@example.com" required />
+
+          <label class="small">اختر نوع التداول</label>
+          <select>
+            <option>العملات الرقمية</option>
+            <option>الأسهم</option>
+            <option>العقود مقابل الفروقات</option>
+            <option>صناديق المؤشرات</option>
+          </select>
+
+          <label class="small">ارفق ملف (محفظتك أو وثيقة)</label>
+          <input type="file" />
+
+          <div style="margin-top:10px">
+            <button class="btn" type="submit">اشترك مجاناً</button>
+          </div>
+        </form>
+
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.03);margin:14px 0" />
+
+        <h4>موقعنا</h4>
+        <p class="small">مكتبنا الافتراضي — متاح عبر المنصات الرقمية. (خرائط مدمجة يمكن إضافتها لاحقاً)</p>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    function calculateRisk(){
+      const cap = Number(document.getElementById('capital').value || 0);
+      const pct = Number(document.getElementById('riskPercent').value || 0);
+      const trades = Number(document.getElementById('trades').value || 1);
+      if(!cap || pct<=0){
+        document.getElementById('riskResult').textContent = 'ادخل قيم صحيحة لبدء الحساب.';
+        return;
+      }
+      const riskPerTrade = (cap * (pct/100));
+      const dailyRisk = riskPerTrade * trades;
+      document.getElementById('riskResult').textContent = `مخاطرة لكل صفقة: $${riskPerTrade.toFixed(2)} — إجمالي مخاطرة يومي (تقريباً): $${dailyRisk.toFixed(2)}`;
+    }
+  </script>
+</body>
+</html>
